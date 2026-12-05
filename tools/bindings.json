@@ -1,0 +1,22 @@
+{
+  "_comment": "怀旧服功夫派 手柄→键鼠。左摇杆=WASD，右摇杆=鼠标。键码=Linux：J=36 K=37 H=35 U=22 I=23 O=24 P=25 1..5=2..6 Enter=28 Esc=1",
+  "bindings": {
+    "left_stick": "wasd",
+    "right_stick": "pointer",
+    "south": {"mouse": "left", "keys": [36], "turbo": "hold"},
+    "east": {"keys": [37]},
+    "west": {"keys": [22]},
+    "north": {"keys": [23]},
+    "l1": {"keys": [35]},
+    "r1": {"keys": [24]},
+    "l2": {"keys": [25]},
+    "r2": {"keys": [2]},
+    "dpad_up": {"keys": [3]},
+    "dpad_down": {"keys": [4]},
+    "dpad_left": {"keys": [5]},
+    "dpad_right": {"keys": [6]},
+    "start": {"keys": [28]},
+    "select": {"keys": [1]},
+    "fn": {"keys": []}
+  }
+}
